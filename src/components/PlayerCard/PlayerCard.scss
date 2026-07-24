@@ -1,0 +1,87 @@
+.player-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+
+  &--selected {
+    border-color: #0f62fe;
+    box-shadow: 0 0 0 2px #0f62fe;
+  }
+
+  &__photo-wrap {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 1.25rem 0 0.75rem;
+  }
+
+  &__photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e0e0;
+  }
+
+  &__body {
+    padding: 0.75rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  &__name {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    color: #161616;
+  }
+
+  &__club {
+    font-size: 0.8rem;
+    color: #525252;
+  }
+
+  &__details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.25rem;
+  }
+
+  &__tag {
+    font-size: 0.75rem;
+    background: #e0e0e0;
+    color: #393939;
+    padding: 0.15rem 0.5rem;
+    border-radius: 20px;
+  }
+
+  &__rating {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  &__rating-label {
+    font-size: 0.75rem;
+    color: #525252;
+  }
+
+  &__rating-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,61 @@
+.player-selector {
+  &__controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+
+  &__search {
+    flex: 1;
+    min-width: 200px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #c6c6c6;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    background: #ffffff;
+    color: #161616;
+
+    &:focus {
+      outline: 2px solid #0f62fe;
+      outline-offset: -2px;
+      border-color: transparent;
+    }
+  }
+
+  &__select {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #c6c6c6;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    background: #ffffff;
+    color: #161616;
+    cursor: pointer;
+
+    &:focus {
+      outline: 2px solid #0f62fe;
+      outline-offset: -2px;
+    }
+  }
+
+  &__count {
+    font-size: 0.875rem;
+    color: #525252;
+    white-space: nowrap;
+    margin-left: auto;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  &__empty {
+    color: #525252;
+    font-size: 0.95rem;
+    padding: 2rem 0;
+    text-align: center;
+  }
+}

@@ -1,0 +1,134 @@
+.player-detail {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  max-width: 420px;
+  margin: 2rem auto;
+  padding: 2rem 2rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  &__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: #525252;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0.25rem 0.4rem;
+    border-radius: 4px;
+
+    &:hover {
+      background: #f4f4f4;
+      color: #161616;
+    }
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 1.25rem;
+  }
+
+  &__photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e0e0;
+    background: #f4f4f4;
+  }
+
+  &__name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+    color: #161616;
+    text-align: center;
+  }
+
+  &__club {
+    font-size: 0.875rem;
+    color: #525252;
+  }
+
+  &__stats {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  &__stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #f4f4f4;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__stat-label {
+    font-size: 0.875rem;
+    color: #525252;
+  }
+
+  &__stat-value {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #161616;
+    text-align: right;
+  }
+
+  &__wiki {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__wiki-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #525252;
+  }
+
+  &__wiki-loading {
+    font-size: 0.875rem;
+    color: #525252;
+    font-style: italic;
+    margin: 0;
+  }
+
+  &__wiki-text {
+    font-size: 0.875rem;
+    color: #161616;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  &__wiki-source {
+    font-size: 0.75rem;
+    color: #8d8d8d;
+  }
+
+  &__wiki-unavailable {
+    font-size: 0.875rem;
+    color: #8d8d8d;
+    font-style: italic;
+    margin: 0;
+  }
+}

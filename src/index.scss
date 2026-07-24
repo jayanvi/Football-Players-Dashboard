@@ -1,2 +1,60 @@
-// Bring in all the styles for Carbon
+// Global Carbon styles
 @use '@carbon/react';
+
+// App layout
+.app {
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+// Push content below the fixed Carbon header (3rem = 48px)
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  padding-top: calc(3rem + 2rem); // header height + breathing room
+}
+
+.app-section {
+  margin-bottom: 3rem;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #161616;
+    margin: 0 0 1rem;
+  }
+}
+
+.app-formation-wrap {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.app-gen-btn {
+  padding: 0.55rem 1.25rem;
+  background: #0f62fe;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &:hover {
+    background: #0353e9;
+  }
+
+  &:active {
+    background: #002d9c;
+  }
+}
